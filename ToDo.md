@@ -16,3 +16,6 @@ thats becuase i have them forwarded from SES --  Id like to strip off that l
  but dont do anyting there yet just see if you can figure out what lib or code they use to read the SMTP
 D)  See if we can directly inject mails instead of having to use SMTP to get them in -
 
+
+* View Emails with headers
+* use the forwarding capabilities
