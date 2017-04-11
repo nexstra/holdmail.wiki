@@ -24,3 +24,6 @@ D)  See if we can directly inject mails instead of having to use SMTP to get
 * cds dist_message_data -> store to S3.   
 * Currently we dont' show bounces.
 * hpe2, portal , should to see bounced email. then popup the Holdmail popup.
+
+
+http://hpe2.nexstra.com:8181/
